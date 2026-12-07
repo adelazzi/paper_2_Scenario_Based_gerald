@@ -33,6 +33,17 @@ W.~B. Fontoura and G.~M. Ribeiro, ``System dynamics for sustainable
   transportation policies: A systematic literature review,'' \emph{urbe.
   Revista Brasileira de Gest{\~a}o Urbana}, vol.~13, p. e20200259, 2021.
 
+\bibitem{Imbugwa2025green}
+G.~B. Imbugwa, T.~Gilb, and M.~Mazzara, ``A green intelligent transport model
+  for urban mobility,'' in \emph{Intelligent Technology for Future
+  Transportation}, ser. Communications in Computer and Information Science,
+  A.~Razminia and D.~H. Nguyen, Eds.\hskip 1em plus 0.5em minus 0.4em\relax
+  Cham: Springer Nature Switzerland, 2025, pp. 324--339.
+
+\bibitem{Imbugwa2025user}
+------, ``A user-centered theoretical model for future urban transit systems,''
+  \emph{Future Transportation}, vol.~5, no.~2, p.~62, 2025.
+
 \bibitem{Melkonyan2020}
 A.~Melkonyan, J.~Koch, and F.~Lohmar, ``Integrated urban mobility policies in
   metropolitan areas: A system dynamics approach for the {Rhine-Ruhr}
@@ -114,10 +125,9 @@ W.~B. Fontoura, M.~J. Radzicki, and G.~M. Ribeiro, ``Using system dynamics to
   2023.
 
 \bibitem{Jing2024}
-P.~Jing, R.~Seshadri, T.~Sakai, A.~Shamshiripour, A.~R. Alho, A.~Lentzakis, and
-  M.~E. Ben-Akiva, ``Evaluating congestion pricing schemes using agent-based
-  passenger and freight microsimulation,'' \emph{Transportation Research Part
-  A: Policy and Practice}, vol. 186, p. 104118, 2024.
+P.~Jing \emph{et~al.}, ``Evaluating congestion pricing schemes using
+  agent-based passenger and freight microsimulation,'' \emph{Transportation
+  Research Part A: Policy and Practice}, vol. 186, p. 104118, 2024.
 
 \bibitem{TarrinoOrtiz2022}
 J.~Tarri{\~n}o-Ortiz, J.~G{\'o}mez, J.~A. Soria-Lara, and J.~M. Vassallo,
@@ -125,11 +135,9 @@ J.~Tarri{\~n}o-Ortiz, J.~G{\'o}mez, J.~A. Soria-Lara, and J.~M. Vassallo,
   \emph{Sustainable Cities and Society}, vol.~77, p. 103562, 2022.
 
 \bibitem{Lazarus2026}
-C.~Guirado, C.~Poliziani, K.~S. Fujita, A.~Todd-Blick, N.~Rezaei, Z.~A.
-  Needell, H.~Laarabi, L.~Jin, X.~Xu, T.~Wenzel, and C.~A. Spurlock,
-  ``Simulating protective cordon pricing to balance congestion management and
-  affordability in {San Francisco},'' \emph{npj Sustainable Mobility and
-  Transport}, vol.~3, no.~1, p.~27, 2026.
+C.~Guirado \emph{et~al.}, ``Simulating protective cordon pricing to balance
+  congestion management and affordability in {San Francisco},'' \emph{npj
+  Sustainable Mobility and Transport}, vol.~3, no.~1, p.~27, 2026.
 
 \bibitem{Verhulst2024}
 C.~Casier, L.~Verhulst, and F.~Witlox, ``Exploring the impact of street
@@ -181,17 +189,15 @@ N.~Zheng, G.~Rérat, and N.~Geroliminis, ``Time-dependent area-based pricing
   vol.~62, pp. 133--148, 2016.
 
 \bibitem{Lazarus2024}
-J.~Lazarus, M.~Schwinn, L.~Toulet, Z.~Yu, A.~Chen, X.~Tang, T.~Kasriel, and
-  A.~Bayen, ``Multi-objective transportation system optimization using
-  agent-based simulation---a study of cordon- and mileage-based congestion
-  pricing,'' \emph{IEEE Transactions on Intelligent Transportation Systems},
-  vol.~25, no.~3, pp. 2270--2280, 2024.
+J.~Lazarus \emph{et~al.}, ``Multi-objective transportation system optimization
+  using agent-based simulation---a study of cordon- and mileage-based
+  congestion pricing,'' \emph{IEEE Transactions on Intelligent Transportation
+  Systems}, vol.~25, no.~3, pp. 2270--2280, 2024.
 
 \bibitem{He2021}
-B.~Y. He, J.~Zhou, Z.~Ma, D.~Wang, D.~Sha, M.~Lee, J.~Y. Chow, and K.~Ozbay,
-  ``A validated multi-agent simulation test bed to evaluate congestion pricing
-  policies on population segments by time-of-day in {New York City},''
-  \emph{Transport Policy}, vol. 101, pp. 145--161, 2021.
+B.~Y. He \emph{et~al.}, ``A validated multi-agent simulation test bed to
+  evaluate congestion pricing policies on population segments by time-of-day in
+  {New York City},'' \emph{Transport Policy}, vol. 101, pp. 145--161, 2021.
 
 \bibitem{Lehe2019}
 L.~Lehe, ``Downtown congestion pricing in practice,'' \emph{Transportation
@@ -237,6 +243,12 @@ R.~Gopalakrishnan, A.~R. Alho, T.~Sakai, Y.~Hara, L.~Cheah, and M.~Ben-Akiva,
   in cities using agent-based simulation,'' \emph{Sustainability}, vol.~12,
   no.~7, p. 2673, 2020.
 
+\bibitem{Imbugwa2021parking}
+G.~B. Imbugwa and M.~Mazzara, ``Towards a secure smart parking solution for
+  business entities,'' in \emph{Advanced Information Networking and
+  Applications (AINA 2021)}, ser. Lecture Notes in Networks and Systems.\hskip
+  1em plus 0.5em minus 0.4em\relax Cham: Springer, 2021, pp. 469--478.
+
 \bibitem{Saif2025}
 M.~Schrader and J.~Bittle, ``A global sensitivity analysis of traffic
   microsimulation input parameters on performance metrics,'' \emph{IEEE
@@ -254,9 +266,8 @@ G.~Lyons and C.~Davidson, ``Guidance for transport planning and policymaking in
   Policy and Practice}, vol.~88, pp. 104--116, 2016.
 
 \bibitem{Wang2024}
-H.~Ye, F.~Wu, T.~Yan, Z.~Li, Z.~Zheng, D.~Zhou, and Q.~Wang, ``Decarbonizing
-  urban passenger transportation: Policy effectiveness and interactions,''
-  \emph{Energy}, vol. 311, p. 133363, 2024.
+H.~Ye \emph{et~al.}, ``Decarbonizing urban passenger transportation: Policy
+  effectiveness and interactions,'' \emph{Energy}, vol. 311, p. 133363, 2024.
 
 \bibitem{Xu2025}
 J.~Xu, H.~Zhang, Y.~Liao, and J.~Fang, ``The synergy impact of private vehicle
@@ -279,8 +290,7 @@ Y.~Barlas, ``Formal aspects of model validity and validation in system
   1996.
 
 \bibitem{Saltelli2008}
-A.~Saltelli, M.~Ratto, T.~Andres, F.~Campolongo, J.~Cariboni, D.~Gatelli,
-  M.~Saisana, and S.~Tarantola, \emph{Global Sensitivity Analysis: The
+A.~Saltelli \emph{et~al.}, \emph{Global Sensitivity Analysis: The
   Primer}.\hskip 1em plus 0.5em minus 0.4em\relax Chichester, U.K.: Wiley,
   2008.
 
@@ -297,13 +307,10 @@ J.~H. Kwakkel, ``The {Exploratory Modeling Workbench}: An open source toolkit
   239--250, 2017.
 
 \bibitem{Grimm2020}
-V.~Grimm, S.~F. Railsback, C.~E. Vincenot, U.~Berger, C.~Gallagher, D.~L.
-  DeAngelis, B.~Edmonds, J.~Ge, J.~Giske, J.~Groeneveld, A.~S.~A. Johnston,
-  A.~Milles, J.~Nabe-Nielsen, J.~G. Polhill, V.~Radchuk, M.-S. Rohw{\"a}der,
-  R.~A. Stillman, J.~C. Thiele, and D.~Ayll{\'o}n, ``The {ODD} protocol for
-  describing agent-based and other simulation models: A second update to
-  improve clarity, replication, and structural realism,'' \emph{Journal of
-  Artificial Societies and Social Simulation}, vol.~23, no.~2, p.~7, 2020.
+V.~Grimm \emph{et~al.}, ``The {ODD} protocol for describing agent-based and
+  other simulation models: A second update to improve clarity, replication, and
+  structural realism,'' \emph{Journal of Artificial Societies and Social
+  Simulation}, vol.~23, no.~2, p.~7, 2020.
 
 \bibitem{Jakarta2026}
 A.~Ilahi, M.~Balac, and K.~W. Axhausen, ``Developing a large-scale agent-based

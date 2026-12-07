@@ -3,7 +3,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Literature Review and Research Gap}
 
-\subsection{Modelling Approaches for Urban Mobility Policy}
+\subsection{Modeling Approaches for Urban Mobility Policy}
 
 Three principal modeling approaches form the basis for the scenario-based simulation of urban mobility: system dynamics, agent-based modeling, and hybrid frameworks. Table~\ref{tab:literature_landscape} maps the distribution of the reviewed studies by modeling approach and policy instrument. The review is narrative: studies were selected for their relevance to scenario-based policy simulation rather than through a systematic search protocol, so the table indicates coverage in the cited literature rather than prevalence in the field as a whole.
 
@@ -62,7 +62,7 @@ Applications include evaluations of sustainable transportation strategies that h
 
 SD's principal limitation is its aggregate representation: individual heterogeneity, spatial detail, and emergent behaviour from micro-level interactions are not directly represented \cite{Maggi2016}. This limits its ability to evaluate policies whose effects depend on differentiated behavioural responses, such as congestion pricing with income-based exemptions \cite{Jing2024} or low-emission zones targeting specific vehicle classes \cite{TarrinoOrtiz2022}.
 
-\subsubsection{Agent-Based Modelling}
+\subsubsection{Agent-Based Modeling}
 
 Agent-based modeling (ABM) represents individual travelers, households, or vehicles as autonomous agents whose interactions generate system-level outcomes \cite{Maggi2016}. This approach is particularly suited for policy evaluation where behavioural heterogeneity, spatial detail, and emergent phenomena are central \cite{Diallo2026}.
 
@@ -90,17 +90,17 @@ Congestion pricing has received substantial attention, with studies examining co
 
 Low-emission zones (LEZs) represent another heavily studied instrument. Tarriño-Ortiz et al. \cite{TarrinoOrtiz2022} analysed the impact of LEZs on modal shift. Diallo et al. \cite{Diallo2026} assessed the Paris LEZ using MATSim, incorporating vehicle replacement, modal shift, and route modification as adaptation strategies. A systematic literature review of LEZs in Europe found that most research has detected a significant decrease in pollutant emissions such as NO\textsubscript{2} and PM\textsubscript{10} within LEZs \cite{Ferreira2025}.
 
-Public transport investment is frequently evaluated. De Santis et al. \cite{DeSantis2025} conducted a systematic review of local public transport investment evaluation methods, identifying a persistent reliance on static and deterministic approaches. Shen and Du \cite{Shen2018} modelled transportation development strategies for Shenzhen. Manser et al. \cite{Manser2020} designed large-scale public transport networks using agent-based microsimulation.
+Public transport investment is frequently evaluated. De Santis et al. \cite{DeSantis2025} conducted a systematic review of local public transport investment evaluation methods, identifying a persistent reliance on static and deterministic approaches. Shen and Du \cite{Shen2018} modeled transportation development strategies for Shenzhen. Manser et al. \cite{Manser2020} designed large-scale public transport networks using agent-based microsimulation.
 
-Micromobility and shared mobility are increasingly prominent. Casier et al. \cite{Verhulst2024} simulated street closures and shared mobility in Ghent. Balac et al. \cite{Balac2018} modelled competing carsharing operators. Cisterna et al. \cite{Cisterna2024} assessed willingness to pay for Mobility-as-a-Service (MaaS) using agent-based modelling.
+Micromobility and shared mobility are increasingly prominent. Casier et al. \cite{Verhulst2024} simulated street closures and shared mobility in Ghent. Balac et al. \cite{Balac2018} modeled competing carsharing operators. Cisterna et al. \cite{Cisterna2024} assessed willingness to pay for Mobility-as-a-Service (MaaS) using agent-based modeling.
 
-Parking policies have been evaluated by Haghshenas et al. \cite{Haghshenas2015} and Rybczak et al. \cite{Rybczak2024}. A modelling framework for parking search applied in Lyon showed how parking restrictions can be assessed for environmental impact \cite{Nicolas2024}. Gopalakrishnan et al. \cite{Gopalakrishnan2020} assessed overnight parking infrastructure policies for commercial vehicles.
+Parking policies have been evaluated by Haghshenas et al. \cite{Haghshenas2015} and Rybczak et al. \cite{Rybczak2024}. A modeling framework for parking search applied in Lyon showed how parking restrictions can be assessed for environmental impact \cite{Nicolas2024}. Gopalakrishnan et al. \cite{Gopalakrishnan2020} assessed overnight parking infrastructure policies for commercial vehicles, and smart parking systems have been proposed to manage parking supply for business entities \cite{Imbugwa2021parking}.
 
 \subsection{Validation and Uncertainty}
 
 Validation practices vary substantially. Asgarpour et al. \cite{Asgarpour2023} employed multiple validation metrics, including comparison with observed traffic counts and sensitivity analysis. Diallo et al. \cite{Diallo2026} validated their MATSim model against empirical data. However, Maggi and Vallino \cite{Maggi2016} note that many ABM studies lack formal validation, and De Santis et al. \cite{DeSantis2025} find that most public transport investment evaluations rely on deterministic point estimates.
 
-Sensitivity analysis is commonly employed, typically involving one-at-a-time parameter perturbation \cite{Haghshenas2015}. Global sensitivity analysis methods, such as Sobol indices, are less common but increasingly applied \cite{Saif2025}. Wiman et al. \cite{Wiman2022} explicitly addressed structural and parametric uncertainty in SD modelling of mode choice transitions.
+Sensitivity analysis is commonly employed, typically involving one-at-a-time parameter perturbation \cite{Haghshenas2015}. Global sensitivity analysis methods, such as Sobol indices, are less common but increasingly applied \cite{Saif2025}. Wiman et al. \cite{Wiman2022} explicitly addressed structural and parametric uncertainty in SD modeling of mode choice transitions.
 
 De Santis et al. \cite{DeSantis2025} identify a critical gap: while uncertainty is widely acknowledged, systematic incorporation into evaluation frameworks remains limited. Gallucci Silva et al. \cite{GallucciSilva2025} similarly note that scenario studies rarely explore deep uncertainty. Decision Making Under Deep Uncertainty (DMDU) approaches have been proposed to address these limitations \cite{Marchau2019,Lyons2021}.
 
@@ -112,7 +112,7 @@ The concurrent implementation of multiple policies can yield synergistic effects
 
 The literature review reveals three persistent limitations that this paper addresses.
 
-First, policy interaction effects are systematically under-examined. Most studies evaluate single policies in isolation \cite{GallucciSilva2025}, yet real-world policy packages involve multiple instruments whose combined effects may be synergistic or antagonistic. While some studies have addressed interaction effects \cite{Wang2024,Xu2025}, they do not provide a systematic framework for interaction assessment applicable across modelling traditions.
+First, policy interaction effects are systematically under-examined. Most studies evaluate single policies in isolation \cite{GallucciSilva2025}, yet real-world policy packages involve multiple instruments whose combined effects may be synergistic or antagonistic. While some studies have addressed interaction effects \cite{Wang2024,Xu2025}, they do not provide a systematic framework for interaction assessment applicable across modeling traditions.
 
 Second, validation practices lack standardisation. The absence of common validation metrics and reporting protocols limits comparability across studies and undermines cumulative learning \cite{Maggi2016,Asgarpour2023}.
 
