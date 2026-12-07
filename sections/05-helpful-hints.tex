@@ -1,0 +1,36 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  sections/05-helpful-hints.tex   —   §V. Helpful Hints
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Policy Analysis and Discussion}
+
+\subsection{Contribution and Positioning}
+
+This paper makes 3 contributions. First, it synthesises the state of the art in scenario-based simulation for sustainable urban mobility, identifying three persistent limitations. Second, it proposes an integrated framework that addresses these limitations. Third, it demonstrates the framework's application through a worked example and discusses implications for policy analysis. The framework is positioned as a methodological contribution rather than an empirical study.
+
+\subsection{Comparison with Existing Frameworks}
+
+The proposed framework shares features with existing methodological approaches. Asgarpour et al. \cite{Asgarpour2023} propose a model-driven simulation-based paradigm for decision support. Our framework extends this by specifying a structured scenario generation protocol and a formal policy interaction assessment matrix.
+
+Melkonyan et al. \cite{Melkonyan2020} and Dingil et al. \cite{Dingil2023} simulate integrated policy packages, but do not provide a systematic framework for interaction assessment. Our matrix addresses this gap, building on insights from research demonstrating that the combination of different vehicle restriction policies and public transportation enhancement strategies has varying effects on commuters' mode choices \cite{Xu2025}.
+
+De Santis et al. \cite{DeSantis2025} review evaluation methods for public transport investment and identify a gap in uncertainty treatment. Our framework responds to this by incorporating structured uncertainty exploration \cite{Marchau2019}.
+
+Wiman et al. \cite{Wiman2022} address structural and parametric uncertainty in SD modelling. Our framework generalises this approach by specifying uncertainty robustness as a validation dimension applicable across modelling traditions.
+
+\subsection{Policy Implications}
+
+The findings have several implications for policy analysis. The weighted priority system in simulation models allows policymakers to adjust parameters to prioritise specific goals sustainability, equity, or efficiency enabling tailor-made solutions according to local policy priorities.
+
+Research has demonstrated that combining ``avoid,'' ``shift,'' and ``improve'' policies achieves greater emission reductions than individual measures, but that even integrated strategies may remain insufficient for achieving climate neutrality by 2050 without additional measures such as intelligent urban planning and the 20-minute city concept \cite{Safronova2025}. This underscores the importance of the policy interaction assessment matrix proposed in this framework.
+
+The model's computational tractability and scalability are essential for practical deployment. Agent-based simulations have successfully replicated observed travel behaviour from household travel survey data, demonstrating their effectiveness for policy evaluation in complex urban contexts \cite{Jakarta2026}.
+
+\subsection{Limitations}
+
+Several limitations should be acknowledged. First, the framework is model-agnostic, and its application requires adaptation to the specific modelling approach employed. Second, the computational requirements of the policy interaction assessment matrix may be prohibitive for models with high run times. Third, the framework does not specify how to resolve disagreements between model outputs and observed data, nor how to weight different validation metrics.
+
+Fourth, the worked example is illustrative and does not demonstrate empirical application. Fifth, the framework does not yet address multi-agent interactions; game-theoretic extensions could model these interactions.
+
+\subsection{Future Research Directions}
+
+Future research should pursue three directions. First, empirical application of the framework to diverse urban contexts would test its transferability. Second, methodological research on efficient strategies for policy interaction assessment would address the computational burden. Third, research on communicating uncertainty and interaction effects to policymakers would enhance the framework's practical utility.

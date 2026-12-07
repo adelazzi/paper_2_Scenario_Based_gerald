@@ -1,0 +1,179 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  sections/03-math.tex   —   §III. Math
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Methodological Framework}
+
+\subsection{Overview}
+
+We propose an integrated framework for scenario-based simulation of sustainable urban mobility policies. The framework has three components: (1) a scenario generation protocol, (2) a policy interaction assessment matrix, and (3) a multi-criteria validation approach. The framework is model-agnostic. Figure~\ref{fig:framework_overview} presents the overall structure.
+
+
+\begin{figure}[htbp]
+    \centering
+    \input{media/framework_overview}
+    \caption{Overview of the proposed methodological framework. The dashed arrow indicates iterative refinement.}
+    \label{fig:framework_overview}
+\end{figure}
+
+
+\subsection{Scenario Generation Protocol}
+
+The scenario generation protocol specifies a structured procedure for defining scenarios that are internally consistent, policy-relevant, and transparently documented. The protocol has five steps, illustrated in Figure~\ref{fig:scenario_protocol}.
+
+\begin{figure}[htbp]
+    \centering
+    \input{media/scenario_protocol}
+    \caption{The five-step scenario generation protocol. The dashed arrow indicates iteration.}
+    \label{fig:scenario_protocol}
+\end{figure}
+
+\subsubsection{Step 1: Baseline Definition}
+
+The baseline represents the current state of the urban mobility system, including modal shares, vehicle fleet composition, infrastructure capacity, travel demand patterns, and emissions levels. The baseline should be documented with reference to data sources and assumptions \cite{Borgato2025}. Where empirical data are unavailable, assumptions should be stated explicitly and subjected to sensitivity analysis \cite{Saif2025}.
+
+\subsubsection{Step 2: Policy Instrument Selection}
+
+Policy instruments are selected based on their relevance to the urban context and their presence in the policy discourse. Potential instruments include congestion pricing, low-emission zones, public transport investment, micromobility promotion, parking reform, shared mobility integration, vehicle electrification incentives, and land-use planning measures \cite{Fontoura2021,GallucciSilva2025}. The selection should be justified with reference to policy documents, stakeholder priorities, or literature evidence.
+
+\subsubsection{Step 3: Scenario Construction}
+
+Scenarios are constructed by combining policy instruments at specified intensities and implementation timelines. Each scenario should specify the policy instruments included, their intensity, implementation timing, and the time horizon of assessment \cite{Asgarpour2023}. Gallucci Silva et al. \cite{GallucciSilva2025} found that most researchers used a combination of methodologies to build their scenarios, with workshops with experts and literature review being the most commonly used approaches.
+
+\subsubsection{Step 4: Assumption Documentation}
+
+For each scenario, all assumptions regarding exogenous trends, behavioural parameters, and model structure should be documented in a standardised format. This transparency is essential for reproducibility and comparability \cite{Maggi2016}.
+
+\subsubsection{Step 5: Scenario Matrix}
+
+The scenarios are arranged in a matrix that facilitates systematic comparison. Table~\ref{tab:scenario_matrix} presents an illustrative structure.
+
+
+\begin{table}[htbp]
+\caption{Illustrative Scenario Matrix Structure}
+\label{tab:scenario_matrix}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.2}
+
+\begin{tabular}{@{}p{0.25\columnwidth}cccc@{}}
+\hline
+\textbf{Scenario} &
+\textbf{Pricing} &
+\textbf{LEZ} &
+\textbf{PT Invest.} &
+\textbf{Micromobility} \\
+\hline
+Baseline & --- & --- & --- & --- \\
+
+S1: Pricing only & Medium & --- & --- & --- \\
+
+S2: LEZ only & --- & Medium & --- & --- \\
+
+S3: PT investment & --- & --- & High & --- \\
+
+S4: Micromobility & --- & --- & --- & High \\
+
+S5: Integrated & Medium & Medium & High & High \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{\columnwidth}{\scriptsize
+\textit{Note:} Intensity levels are illustrative. Actual levels should be calibrated to the urban context.
+}
+\end{table}
+
+
+\subsection{Policy Interaction Assessment Matrix}
+
+A distinctive contribution of the proposed framework is the policy interaction assessment matrix. For each pair of policies $(i,j)$, the interaction effect $\Delta_{ij}$ is defined as:
+
+\begin{equation}
+\Delta_{ij} = E_{ij} - (E_i + E_j)
+\label{eq:interaction}
+\end{equation}
+
+where $E_{ij}$ is the outcome indicator when policies $i$ and $j$ are implemented jointly, and $E_i$, $E_j$ are the outcomes when each policy is implemented individually. A positive $\Delta_{ij}$ indicates synergy; a negative $\Delta_{ij}$ indicates antagonism. Figure~\ref{fig:interaction_matrix} provides a conceptual illustration.
+
+\begin{figure}[htbp]
+    \centering
+    \input{media/interaction_matrix}
+    \caption{Conceptual illustration of the policy interaction assessment matrix. Diagonal cells (self-interaction) are not applicable.}
+    \label{fig:interaction_matrix}
+\end{figure}
+
+Outcome indicators may include modal share, vehicle kilometres travelled, emissions, average travel time, accessibility, and equity metrics \cite{Jing2024,Diallo2026}. The interaction matrix is populated by running simulations for each policy individually and for each policy pair. For $n$ policies, this requires $n$ single-policy simulations and $n(n-1)/2$ pairwise simulations.
+
+Research on decarbonising urban passenger transportation has shown that the concurrent implementation of multiple policies can yield synergistic effects or trade-offs \cite{Wang2024}, and studies of vehicle restriction and public transport improvement measures have demonstrated that combined implementation can produce outcomes that differ from the sum of individual effects \cite{Xu2025}.
+
+\subsection{Multi-Criteria Validation Approach}
+
+We propose a three-dimensional validation framework: internal consistency, external validity, and robustness to uncertainty (Figure~\ref{fig:validation_framework}).
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    node distance=0.7cm,
+    dim/.style={
+        rectangle,
+        draw,
+        rounded corners,
+        minimum width=4.5cm,
+        minimum height=1.5cm,
+        align=center,
+        font=\small
+    },
+    arrow/.style={
+        -{Stealth[length=2mm]},
+        thick
+    }
+]
+
+\node[dim] (int) {
+    \textbf{Internal Consistency}\\[3pt]
+    Constraint checks\\
+    Conservation laws\\
+    Expected responses
+};
+
+\node[dim, below=of int] (ext) {
+    \textbf{External Validity}\\[3pt]
+    RMSE, MAE, $R^2$\\
+    Confusion matrices\\
+    Qualitative checks
+};
+
+\node[dim, below=of ext] (unc) {
+    \textbf{Uncertainty Robustness}\\[3pt]
+    Local sensitivity\\
+    Global sensitivity\\
+    Scenario exploration
+};
+
+\draw[arrow] (int) -- (ext);
+\draw[arrow] (ext) -- (unc);
+
+\end{tikzpicture}
+
+\caption{The three-dimensional validation framework.}
+\label{fig:validation_framework}
+\end{figure}
+
+
+\subsubsection{Internal Consistency}
+
+Internal consistency checks verify that the model behaves as intended under controlled conditions, testing that constraints are satisfied, that conservation laws hold, and that the model responds to parameter changes in the expected direction \cite{Asgarpour2023}.
+
+\subsubsection{External Validity}
+
+External validity assesses the correspondence between model outputs and observed data. Recommended metrics include root mean square error (RMSE), mean absolute error (MAE), and coefficient of determination ($R^2$) for continuous outcomes, and confusion matrices for categorical outcomes such as mode choice \cite{Maggi2016}.
+
+\subsubsection{Uncertainty Robustness}
+
+Uncertainty robustness assesses the stability of conclusions under parameter and structural uncertainty. We recommend local sensitivity analysis, global sensitivity analysis, and scenario-based uncertainty exploration \cite{Wiman2022,Saif2025}. DMDU approaches provide a structured framework for this exploration \cite{Marchau2019,Lyons2021}.
+
+\subsection{Reporting Standards}
+
+Transparency in reporting is essential for reproducibility and comparability. We recommend that studies report the model type, structure, and software; data sources and assumptions; scenario definitions; parameter values with sources; validation metrics and results; sensitivity analysis methods and findings; and limitations. This reporting standard aligns with emerging guidelines for simulation-based research \cite{Asgarpour2023,DeSantis2025}.

@@ -1,0 +1,41 @@
+\begin{tikzpicture}[
+    node distance=0.8cm,
+    box/.style={
+        rectangle,
+        draw=black,
+        line width=0.8pt,
+        minimum width=5.0cm,
+        minimum height=1.3cm,
+        align=center,
+        font=\small
+    },
+    arrow/.style={
+        ->,
+        draw=black,
+        line width=0.8pt
+    }
+]
+
+\node[box] (sd) {
+    \textbf{System Dynamics}\\
+    Aggregate feedback\\
+    Long-term dynamics
+};
+
+\node[box, below=of sd] (abm) {
+    \textbf{Agent-Based Modelling}\\
+    Individual heterogeneity\\
+    Emergent behaviour
+};
+
+\node[box, below=of abm] (hybrid) {
+    \textbf{Hybrid Approaches}\\
+    Multi-scale integration\\
+    Feedback + heterogeneity
+};
+
+\draw[arrow] (sd) -- (abm);
+\draw[arrow] (abm) -- (hybrid);
+\draw[arrow, dashed] (sd.east) to[bend left=35] (hybrid.east);
+
+\end{tikzpicture}

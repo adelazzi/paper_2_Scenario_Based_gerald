@@ -1,0 +1,65 @@
+\begin{tikzpicture}[
+    node distance=0.65cm,
+    comp/.style={
+        rectangle,
+        draw,
+        rounded corners,
+        minimum width=4.2cm,
+        minimum height=1.1cm,
+        align=center,
+        font=\small,
+        fill=blue!8
+    },
+    io/.style={
+        rectangle,
+        draw,
+        dashed,
+        rounded corners,
+        minimum width=4.2cm,
+        minimum height=0.9cm,
+        align=center,
+        font=\small,
+        fill=gray!8
+    },
+    arrow/.style={
+        -{Stealth[length=2mm]},
+        thick
+    }
+]
+
+\node[io] (input) {
+    \textbf{Urban Context}\\
+    Data and Policy Objectives
+};
+
+\node[comp, below=of input] (scen) {
+    \textbf{1. Scenario Generation}
+};
+
+\node[comp, below=of scen] (inter) {
+    \textbf{2. Policy Interaction Matrix}
+};
+
+\node[comp, below=of inter] (valid) {
+    \textbf{3. Multi-Criteria Validation}
+};
+
+\node[io, below=of valid] (output) {
+    \textbf{Policy Insights}\\
+    Robust Conclusions
+};
+
+% Main workflow arrows
+\draw[arrow] (input) -- (scen);
+\draw[arrow] (scen) -- (inter);
+\draw[arrow] (inter) -- (valid);
+\draw[arrow] (valid) -- (output);
+
+% Iterative feedback loop
+\draw[arrow, dashed]
+    (valid.east) -- ++(1.0,0)
+    |- (scen.east)
+    node[pos=0.25, right, font=\scriptsize, align=left]
+    {Iterative\\refinement};
+
+\end{tikzpicture}

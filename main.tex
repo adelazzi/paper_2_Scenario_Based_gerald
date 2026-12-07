@@ -1,0 +1,42 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  main.tex  —  CONSOLIDATOR
+%  Faithful LaTeX reproduction of  injoit_template_eng.docx
+%  (INJOIT Journal — derived from the IEEE TRANS-JOUR Word template)
+%
+%  This file contains NO content. It only:
+%    1. declares the document class,
+%    2. pulls in configuration (preamble + metadata),
+%    3. pulls in front matter, sections, and back matter in order.
+%
+%  Engine : pdfLaTeX (recommended) — also XeLaTeX / LuaLaTeX
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[conference]{IEEEtran}
+
+\input{config/preamble}
+\input{config/metadata}
+
+\begin{document}
+
+\IEEEoverridecommandlockouts
+\maketitle
+
+%------------------------------------------------------------ front matter --
+\input{frontmatter/abstract}
+
+%------------------------------------------------------------------ body ----
+\input{sections/01-introduction}
+\input{sections/02-procedure}
+\input{sections/03-math}
+\input{sections/04-units}
+\input{sections/05-helpful-hints}
+\input{sections/09-conclusion}
+% \input{sections/11-acknowledgment}
+
+%------------------------------------------------------------- back matter --
+\nocite{*}
+\bibliographystyle{IEEEtran}              
+\bibliography{backmatter/references}
+\input{frontmatter/biographies}
+
+\end{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

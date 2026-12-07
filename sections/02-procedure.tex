@@ -1,0 +1,121 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  sections/02-procedure.tex   —   §II. Procedure for Paper Submission
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Literature Review and Research Gap}
+
+\subsection{Modelling Approaches for Urban Mobility Policy}
+
+Three principal modeling approaches form the basis for the scenario-based simulation of urban mobility: system dynamics, agent-based modeling, and hybrid frameworks. Table~\ref{tab:literature_landscape} maps the distribution of the reviewed studies by modeling approach and policy instrument.
+
+
+\begin{table}[htbp]
+\caption{Literature Landscape: Distribution of Reviewed Studies by Modeling Approach and Policy Instrument}
+\label{tab:literature_landscape}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabular}{@{}p{0.47\columnwidth}ccc@{}}
+\hline
+\textbf{Policy Instrument} & \textbf{SD} & \textbf{ABM} & \textbf{Hybrid} \\
+\hline
+Congestion pricing
+    & $\bullet$ & $\bullet\bullet\bullet$ & $\bullet$ \\
+
+Low-emission zones
+    & --- & $\bullet\bullet\bullet$ & --- \\
+
+Public transport investment
+    & $\bullet\bullet$ & $\bullet\bullet$ & $\bullet$ \\
+
+Micromobility / shared mobility
+    & --- & $\bullet\bullet\bullet$ & --- \\
+
+Parking policies
+    & $\bullet$ & $\bullet\bullet$ & --- \\
+
+Integrated policy packages
+    & $\bullet\bullet$ & $\bullet$ & $\bullet\bullet$ \\
+
+Policy interaction effects
+    & --- & $\bullet$ & --- \\
+\hline
+\end{tabular}
+
+\vspace{2pt}
+\parbox{\columnwidth}{\scriptsize
+\textit{Note:} Symbols indicate relative frequency:
+$\bullet\bullet\bullet$ many,
+$\bullet\bullet$ some,
+$\bullet$ few, and --- none.
+Based on the references cited in this section.
+}
+\end{table}
+
+
+\subsubsection{System Dynamics}
+
+System dynamics (SD) models represent urban transport systems as interconnected stocks, flows, and feedback loops \cite{Fontoura2021}. Their strength lies in capturing aggregate dynamics over long time horizons and identifying leverage points for policy intervention \cite{Melkonyan2020}. A systematic review of SD applications in smart cities found that energy and mobility research is increasingly adopting hybrid quantitative simulations, with such models essential to predict critical tipping points \cite{Zanker2026}.
+
+Applications include evaluations of sustainable transportation strategies that have been used in Chinese cities \cite{Shen2018} and participatory SD models for the Rhine-Ruhr metropolitan region \cite{Melkonyan2020}. Hybrid SD-ABM approaches have been used to simulate urban transport carbon dioxide reduction pathways in China \cite{Liu2023}, while SD applications in Isfahan evaluated sustainable transport policies \cite{Haghshenas2015}, and U.S. cities investigated carbon footprint reduction \cite{Ercan2016}. SD has also been used to explore transport mode choice transitions under structural and parametric uncertainty \cite{Wiman2022}, and to understand the long-term impact of new mobility services in Rio de Janeiro \cite{Nascimento2024}.
+
+SD's principal limitation is its aggregate representation: individual heterogeneity, spatial detail, and emergent behaviour from micro-level interactions are not directly represented \cite{Maggi2016}. This limits its ability to evaluate policies whose effects depend on differentiated behavioural responses, such as congestion pricing with income-based exemptions \cite{Jing2024} or low-emission zones targeting specific vehicle classes \cite{TarrinoOrtiz2022}.
+
+\subsubsection{Agent-Based Modelling}
+
+Agent-based modeling (ABM) represents individual travelers, households, or vehicles as autonomous agents whose interactions generate system-level outcomes \cite{Maggi2016}. This approach is particularly suited for policy evaluation where behavioural heterogeneity, spatial detail, and emerging phenomena are central \cite{Diallo2026}.
+
+Maggi and Vallino \cite{Maggi2016} provide a critical review of ABM applications in urban mobility, identifying a persistent gap between academic model development and policy application. Few ABMs have been implemented by policy makers, a finding echoed by subsequent reviews \cite{Asgarpour2023}.
+
+Prominent applications include MATSim-based evaluations of low-emission zones in Paris, where the simulation indicated that 27\% of affected agents use vehicles banned within the LEZ shift to alternative modes, including walking, cycling, and public transport \cite{Diallo2026}. Congestion pricing in San Francisco has been evaluated using the BEAM CORE agent-based workflow, comparing flat-rate and income-based schemes \cite{Lazarus2026}. Street closures combined with shared mobility in Ghent have also been simulated \cite{Verhulst2024}. ABM has been used to assess travel behaviour interventions in mode shift in Dublin \cite{Carroll2026}, and car-use reduction policies in Munich \cite{Adamidis2026}. The MAMCABM framework combines multi-actor multi-criteria analysis with agent-based modeling to support mobility decision-making \cite{MAMCABM2024}.
+
+ABM's principal limitations are computational intensity for large-scale applications, calibration challenges with limited behavioural data, and sensitivity to behavioural parameter assumptions \cite{Diallo2026,Hori2021}.
+
+\subsubsection{Hybrid Approaches}
+
+Hybrid models combine SD's strength in representing aggregate feedback with ABM's capacity for individual-level heterogeneity \cite{Liu2023}. Hybrid quantitative simulations are increasingly adopted in energy and mobility research \cite{Zanker2026}. Shepherd \cite{Shepherd2014} notes that hybrid approaches remain relatively rare but offer potential to capture multi-scale dynamics. Cascetta \cite{Cascetta2009} provides an early framework for integrating aggregate and disaggregate modeling perspectives.
+
+\subsection{Scenario Development Practices}
+
+ The development of the Scenario varies widely between studies. Borgato et al. \cite{Borgato2025} modeled pathways to zero-emission urban mobility in five European cities using MOMOS, defining four scenarios focused on different policy mixes. Gallucci Silva et al. \cite{GallucciSilva2025} reviewed 24 scenario studies and identified 88 distinct scenarios, classifying them by thematic focus and methodological approach. Their analysis showed that most scenarios reflect a tendency for public policies to align with new technologies, market pressures, and benchmark cities.
+
+Asgarpour et al. \cite{Asgarpour2023} proposed a model-driven, simulation-based paradigm for decision support in urban mobility policy design. Safronova \cite{Safronova2025} applied scenario analysis to guide local authorities in achieving climate neutrality in transport, using the Avoid-Shift-Improve framework. A case study of Riga showed that combining these strategies leads to notable emission reductions but remains insufficient for achieving climate neutrality by 2050 without additional measures \cite{Safronova2025}.
+
+A recurring limitation is the predominance of single-policy scenarios. Gallucci Silva et al. \cite{GallucciSilva2025} found that most studies evaluated one policy at a time, neglecting interaction effects. Melkonyan et al. \cite{Melkonyan2020} is a notable exception, simulating integrated policy packages. Dingil et al. \cite{Dingil2023} similarly created multiple policy scenarios for Ústí nad Labem but did not systematically assess interaction effects.
+
+\subsection{Policy Instruments Evaluated}
+
+Congestion pricing has received substantial attention, with studies examining cordon pricing \cite{Jing2024}, area-based pricing \cite{Zheng2015}, and income-based schemes \cite{Lazarus2026}. Lazarus et al. \cite{Lazarus2024} explored multi-objective optimisation of cordon- and mileage-based pricing, explicitly addressing equity. He et al. \cite{He2021} developed a validated multi-agent simulation test bed for congestion pricing in New York City. International experience documented by Lehe \cite{Lehe2019} shows that Singapore's Area License Scheme reduced entries to its restricted zone by 44\%, London's Congestion Charge decreased car/minicab entries by 33\%, Stockholm's Congestion Tax reduced cordon crossings by 20\%, and Milan's Area C scheme led to a 30\% reduction in vehicle entries.
+
+Low-emission zones (LEZs) represent another heavily studied instrument. Tarriño-Ortiz et al. \cite{TarrinoOrtiz2022} analysed the impact of LEZs on modal shift. Diallo et al. \cite{Diallo2026} assessed the Paris LEZ using MATSim, incorporating vehicle replacement, modal shift, and route modification as adaptation strategies. A systematic literature review of LEZs in Europe found that most research has detected a significant decrease in pollutant emissions such as NO\textsubscript{2} and PM\textsubscript{10} within LEZs \cite{Ferreira2025}.
+
+Public transport investment is frequently evaluated. De Santis et al. \cite{DeSantis2025} conducted a systematic review of local public transport investment evaluation methods, identifying a persistent reliance on static and deterministic approaches. Shen and Du \cite{Shen2018} modelled public transport development strategies. Manser et al. \cite{Manser2020} designed large-scale public transport networks using agent-based microsimulation.
+
+Micromobility and shared mobility are increasingly prominent. Verhulst et al. \cite{Verhulst2024} simulated street closures and shared mobility in Ghent. Balac et al. \cite{Balac2018} modelled competing carsharing operators. Cisterna et al. \cite{Cisterna2024} assessed willingness to pay for Mobility-as-a-Service (MaaS) using agent-based modelling.
+
+Parking policies have been evaluated by Haghshenas et al. \cite{Haghshenas2015} and Rybczak et al. \cite{Rybczak2024}. A modelling framework for parking search applied in Lyon showed how parking restrictions can be assessed for environmental impact \cite{Nicolas2024}. Gopalakrishnan et al. \cite{Gopalakrishnan2020} assessed overnight parking infrastructure policies for commercial vehicles.
+
+\subsection{Validation and Uncertainty}
+
+Validation practices vary substantially. Asgarpour et al. \cite{Asgarpour2023} employed multiple validation metrics, including comparison with observed traffic counts and sensitivity analysis. Diallo et al. \cite{Diallo2026} validated their MATSim model against empirical data. However, Maggi and Vallino \cite{Maggi2016} note that many ABM studies lack formal validation, and De Santis et al. \cite{DeSantis2025} find that most public transport investment evaluations rely on deterministic point estimates.
+
+Sensitivity analysis is commonly employed, typically involving one-at-a-time parameter perturbation \cite{Haghshenas2015}. Global sensitivity analysis methods, such as Sobol indices, are less common but increasingly applied \cite{Saif2025}. Wiman et al. \cite{Wiman2022} explicitly addressed structural and parametric uncertainty in SD modelling of mode choice transitions.
+
+De Santis et al. \cite{DeSantis2025} identify a critical gap: while uncertainty is widely acknowledged, systematic incorporation into evaluation frameworks remains limited. Gallucci Silva et al. \cite{GallucciSilva2025} similarly note that scenario studies rarely explore deep uncertainty. Decision Making Under Deep Uncertainty (DMDU) approaches have been proposed to address these limitations \cite{Marchau2019,Lyons2021}.
+
+\subsection{Policy Interaction Effects}
+
+The concurrent implementation of multiple policies can yield synergistic effects or trade-offs. Research on decarbonising urban passenger transportation has identified complementation, synergy, and conflicts among different policies \cite{Wang2024}. Xu et al. \cite{Xu2025} demonstrated that improvements in bus frequency, regardless of the specific vehicle restriction policy they are combined with, lead to a win--win situation, enhancing commuter surplus and promoting a shift to public transportation modes. A study on superblocks using cost--benefit and system dynamics analysis found that when implementing superblocks under high traffic demand, the increase in generalised cost calls for complementary measures \cite{Superblocks2025}.
+
+\subsection{Research Gap}
+
+The literature review reveals three persistent limitations that this paper addresses.
+
+First, policy interaction effects are systematically under-examined. Most studies evaluate single policies in isolation \cite{GallucciSilva2025}, yet real-world policy packages involve multiple instruments whose combined effects may be synergistic or antagonistic. While some studies have addressed interaction effects \cite{Wang2024,Xu2025}, they do not provide a systematic framework for interaction assessment applicable across modelling traditions.
+
+Second, validation practices lack standardisation. The absence of common validation metrics and reporting protocols limits comparability across studies and undermines cumulative learning \cite{Maggi2016,Asgarpour2023}.
+
+Third, deep uncertainty is insufficiently addressed. Despite widespread recognition that urban mobility futures are characterised by technological, behavioural, and policy unknowns \cite{Wiman2022,DeSantis2025}, most studies employ limited sensitivity analysis rather than structured uncertainty exploration. DMDU approaches exist but remain primarily academic \cite{Marchau2019}.
+
+These gaps motivate the framework proposed in the following section.
