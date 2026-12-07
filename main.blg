@@ -15,42 +15,42 @@ Database file #1: backmatter/references.bib
 Done.
 You've used 51 entries,
             4087 wiz_defined-function locations,
-            1161 strings with 18275 characters,
-and the built_in function-call counts, 37784 in all, are:
-= -- 3247
-> -- 906
-< -- 286
-+ -- 474
-- -- 170
-* -- 1756
-:= -- 5741
-add.period$ -- 103
+            1165 strings with 18969 characters,
+and the built_in function-call counts, 40454 in all, are:
+= -- 3428
+> -- 1052
+< -- 324
++ -- 560
+- -- 203
+* -- 1919
+:= -- 6007
+add.period$ -- 104
 call.type$ -- 51
 change.case$ -- 49
-chr.to.int$ -- 567
+chr.to.int$ -- 657
 cite$ -- 51
-duplicate$ -- 2863
-empty$ -- 2854
-format.name$ -- 214
-if$ -- 8852
+duplicate$ -- 2993
+empty$ -- 2996
+format.name$ -- 241
+if$ -- 9486
 int.to.chr$ -- 0
 int.to.str$ -- 51
-missing$ -- 475
+missing$ -- 509
 newline$ -- 176
 num.names$ -- 52
-pop$ -- 1052
+pop$ -- 1134
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 2
-skip$ -- 3020
+skip$ -- 3210
 stack$ -- 0
-substring$ -- 1541
-swap$ -- 2326
-text.length$ -- 97
+substring$ -- 1763
+swap$ -- 2511
+text.length$ -- 105
 text.prefix$ -- 0
 top$ -- 5
 type$ -- 51
 warning$ -- 0
-while$ -- 175
+while$ -- 179
 width$ -- 53
-write$ -- 523
+write$ -- 531

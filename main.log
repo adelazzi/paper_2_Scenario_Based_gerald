@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.15)  7 DEC 2026 10:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.15)  8 DEC 2026 00:01
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -837,7 +837,10 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 (./media/scenario_protocol.tex) [4] (./media/interaction_matrix.tex))
 (./sections/04-units.tex [5] (./media/application_workflow.tex)
 (./media/illustrative_interactions.tex)) (./sections/05-helpful-hints.tex
-[6]) (./sections/09-conclusion.tex) (./main.bbl [7] [8])
+[6]) (./sections/09-conclusion.tex) (./main.bbl [7]
+Underfull \vbox (badness 1077) has occurred while \output is active []
+
+ [8])
 
 ** Conference Paper **
 Before submitting the final camera ready copy, remember to:
@@ -860,11 +863,11 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: B21C81B308E0F040899424551ED71BD5;6670.
  ) 
 Here is how much of TeX's memory you used:
- 25698 strings out of 467533
- 476050 string characters out of 5422137
- 927738 words of memory out of 5000000
+ 25710 strings out of 467533
+ 476140 string characters out of 5422137
+ 927894 words of memory out of 5000000
  53622 multiletter control sequences out of 15000+600000
- 768750 words of font info for 432 fonts, out of 8000000 for 9000
+ 769175 words of font info for 440 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  89i,12n,97p,1429b,869s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
@@ -883,10 +886,10 @@ r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share
 dist/fonts/type1/urw/times/utmbi8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/ut
 mri8a.pfb>
-Output written on main.pdf (9 pages, 234594 bytes).
+Output written on main.pdf (9 pages, 235182 bytes).
 PDF statistics:
- 520 PDF objects out of 1000 (max. 8388607)
- 470 compressed objects within 5 object streams
+ 519 PDF objects out of 1000 (max. 8388607)
+ 469 compressed objects within 5 object streams
  110 named destinations out of 1000 (max. 500000)
  62765 words of extra memory for PDF output out of 74296 (max. 10000000)
 
