@@ -87,14 +87,17 @@ S5: Integrated & Medium & Medium & High & High \\
 
 \subsection{Policy Interaction Assessment Matrix}
 
-A distinctive contribution of the proposed framework is the policy interaction assessment matrix. For each pair of policies $(i,j)$, the interaction effect $\Delta_{ij}$ is defined as:
+A distinctive contribution of the proposed framework is the policy interaction assessment matrix. Let $E_0$ denote the value of an outcome indicator in the baseline scenario, $E_i$ and $E_j$ its values when policies $i$ and $j$ are implemented individually, and $E_{ij}$ its value when they are implemented jointly. If the two policies acted independently, the joint effect would equal the sum of the individual effects relative to the baseline. The interaction effect $\Delta_{ij}$ is therefore defined as the deviation from additivity:
 
 \begin{equation}
-\Delta_{ij} = E_{ij} - (E_i + E_j)
+\begin{aligned}
+\Delta_{ij} &= s\left[(E_{ij}-E_0) - \big((E_i-E_0)+(E_j-E_0)\big)\right]\\
+            &= s\left(E_{ij}-E_i-E_j+E_0\right)
+\end{aligned}
 \label{eq:interaction}
 \end{equation}
 
-where $E_{ij}$ is the outcome indicator when policies $i$ and $j$ are implemented jointly, and $E_i$, $E_j$ are the outcomes when each policy is implemented individually. A positive $\Delta_{ij}$ indicates synergy; a negative $\Delta_{ij}$ indicates antagonism. Figure~\ref{fig:interaction_matrix} provides a conceptual illustration.
+where $s=+1$ for indicators where higher values are desirable (e.g., public transport share, accessibility) and $s=-1$ for indicators where lower values are desirable (e.g., emissions, travel time). With this sign convention, a positive $\Delta_{ij}$ indicates synergy (the combination performs better than the sum of its parts), a negative $\Delta_{ij}$ indicates antagonism, and $\Delta_{ij}=0$ indicates additivity. This definition corresponds to the two-factor interaction effect in a $2^2$ factorial design \cite{Montgomery2017}. Figure~\ref{fig:interaction_matrix} provides a conceptual illustration.
 
 \begin{figure}[htbp]
     \centering
@@ -103,7 +106,7 @@ where $E_{ij}$ is the outcome indicator when policies $i$ and $j$ are implemente
     \label{fig:interaction_matrix}
 \end{figure}
 
-Outcome indicators may include modal share, vehicle kilometres travelled, emissions, average travel time, accessibility, and equity metrics \cite{Jing2024,Diallo2026}. The interaction matrix is populated by running simulations for each policy individually and for each policy pair. For $n$ policies, this requires $n$ single-policy simulations and $n(n-1)/2$ pairwise simulations.
+Outcome indicators may include modal share, vehicle kilometres travelled, emissions, average travel time, accessibility, and equity metrics \cite{Jing2024,Diallo2026}. The interaction matrix is populated by running simulations for each policy individually and for each policy pair. For $n$ policies, this requires one baseline run, $n$ single-policy runs, and $n(n-1)/2$ pairwise runs. Because agent-based models are stochastic, each configuration should be replicated with different random seeds, and $\Delta_{ij}$ should be reported with a confidence interval; an interaction should be interpreted only when the interval excludes zero. The pairwise matrix does not capture interactions among three or more instruments. Where these are of interest, or where the number of instruments makes pairwise enumeration costly, full or fractional factorial designs estimate main and interaction effects from fewer runs \cite{Montgomery2017}, and surrogate models can further reduce the computational burden.
 
 Research on decarbonising urban passenger transportation has shown that the concurrent implementation of multiple policies can yield synergistic effects or trade-offs \cite{Wang2024}, and studies of vehicle restriction and public transport improvement measures have demonstrated that combined implementation can produce outcomes that differ from the sum of individual effects \cite{Xu2025}.
 
@@ -168,12 +171,12 @@ Internal consistency checks verify that the model behaves as intended under cont
 
 \subsubsection{External Validity}
 
-External validity assesses the correspondence between model outputs and observed data. Recommended metrics include root mean square error (RMSE), mean absolute error (MAE), and coefficient of determination ($R^2$) for continuous outcomes, and confusion matrices for categorical outcomes such as mode choice \cite{Maggi2016}.
+External validity assesses the correspondence between model outputs and observed data. Recommended metrics include root mean square error (RMSE), mean absolute error (MAE), and coefficient of determination ($R^2$) for continuous outcomes, and confusion matrices for categorical outcomes such as mode choice \cite{Maggi2016}. For system dynamics models, structural and behaviour-reproduction tests provide an established basis for validation \cite{Barlas1996}. Because future policy scenarios cannot be compared with observations, external validity is assessed on the baseline and, where available, on historical policy interventions (back-casting); conclusions about future scenarios rest on this evidence together with the uncertainty analysis below.
 
 \subsubsection{Uncertainty Robustness}
 
-Uncertainty robustness assesses the stability of conclusions under parameter and structural uncertainty. We recommend local sensitivity analysis, global sensitivity analysis, and scenario-based uncertainty exploration \cite{Wiman2022,Saif2025}. DMDU approaches provide a structured framework for this exploration \cite{Marchau2019,Lyons2021}.
+Uncertainty robustness assesses the stability of conclusions under parameter and structural uncertainty. We recommend local sensitivity analysis, global variance-based sensitivity analysis \cite{Saltelli2008,Saif2025}, and scenario-based uncertainty exploration \cite{Wiman2022}. DMDU approaches provide a structured framework for this exploration \cite{Marchau2019,Lyons2021}; in particular, robust decision making evaluates candidate policy packages across a large ensemble of plausible futures \cite{Lempert2003}, and open-source tools such as the EMA Workbench support exploratory modelling and scenario discovery \cite{Kwakkel2017}.
 
 \subsection{Reporting Standards}
 
-Transparency in reporting is essential for reproducibility and comparability. We recommend that studies report the model type, structure, and software; data sources and assumptions; scenario definitions; parameter values with sources; validation metrics and results; sensitivity analysis methods and findings; and limitations. This reporting standard aligns with emerging guidelines for simulation-based research \cite{Asgarpour2023,DeSantis2025}.
+Transparency in reporting is essential for reproducibility and comparability. We recommend that studies report the model type, structure, and software; data sources and assumptions; scenario definitions; parameter values with sources; validation metrics and results; sensitivity analysis methods and findings; and limitations. For agent-based models, the ODD (Overview, Design concepts, Details) protocol provides an established structure for this description \cite{Grimm2020}. This reporting standard aligns with emerging guidelines for simulation-based research \cite{Asgarpour2023,DeSantis2025}.

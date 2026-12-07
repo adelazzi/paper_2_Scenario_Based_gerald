@@ -1,6 +1,6 @@
 \begin{tikzpicture}[
     node distance=0.7cm,
-    step/.style={
+    wfstep/.style={
         rectangle,
         draw=black,
         line width=0.8pt,
@@ -16,21 +16,21 @@
     }
 ]
 
-\node[step] (s1) {\textbf{Step 1:} Baseline Definition};
+\node[wfstep] (s1) {\textbf{Step 1:} Baseline Definition};
 
-\node[step, below=of s1] (s2) {
+\node[wfstep, below=of s1] (s2) {
     \textbf{Step 2:} Policy Instrument Selection
 };
 
-\node[step, below=of s2] (s3) {
+\node[wfstep, below=of s2] (s3) {
     \textbf{Step 3:} Scenario Construction
 };
 
-\node[step, below=of s3] (s4) {
+\node[wfstep, below=of s3] (s4) {
     \textbf{Step 4:} Assumption Documentation
 };
 
-\node[step, below=of s4] (s5) {
+\node[wfstep, below=of s4] (s5) {
     \textbf{Step 5:} Scenario Matrix
 };
 

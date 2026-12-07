@@ -1,6 +1,6 @@
 \begin{tikzpicture}[
     node distance=0.45cm,
-    step/.style={
+    wfstep/.style={
         rectangle,
         draw,
         rounded corners,
@@ -16,40 +16,40 @@
     }
 ]
 
-\node[step] (s1) {
+\node[wfstep] (s1) {
     \textbf{1. Define Baseline}\\
     Modal split, fleet, and demand
 };
 
-\node[step, below=of s1] (s2) {
+\node[wfstep, below=of s1] (s2) {
     \textbf{2. Select Policy Instruments}\\
     Four policy instruments
 };
 
-\node[step, below=of s2] (s3) {
+\node[wfstep, below=of s2] (s3) {
     \textbf{3. Construct Scenarios}\\
     S1--S5
 };
 
-\node[step, below=of s3] (s4) {
+\node[wfstep, below=of s3] (s4) {
     \textbf{4. Single-Policy Simulations}
 };
 
-\node[step, below=of s4] (s5) {
+\node[wfstep, below=of s4] (s5) {
     \textbf{5. Pairwise Simulations}
 };
 
-\node[step, below=of s5] (s6) {
+\node[wfstep, below=of s5] (s6) {
     \textbf{6. Compute Interaction Effects}\\
     $\Delta_{ij}$
 };
 
-\node[step, below=of s6] (s7) {
+\node[wfstep, below=of s6] (s7) {
     \textbf{7. Validation}\\
     Internal, external, and uncertainty
 };
 
-\node[step, below=of s7] (s8) {
+\node[wfstep, below=of s7] (s8) {
     \textbf{8. Derive Policy Implications}
 };
 
